@@ -1,0 +1,103 @@
+# Privacy Policy
+
+Wakeward, version of 2026-12-30
+
+This says what Wakeward knows about you, where that is kept and what you can do about it. Wakeward is made by Kiptonic, an independent developer in New York, USA ("we", "us"), who answers for the data described here. You can reach us at tyler@kiptonic.com.
+
+## In short
+
+- No ads, no trackers, no usage statistics, and we never sell your data.
+- Voice chat passes through our server while you talk and is never recorded. There is no typed chat.
+- Wakeward is played online, on a sea that runs on our server. The server keeps your progress.
+
+## What stays on your PC
+
+In the folder %LOCALAPPDATA%\\Wakeward the game keeps a random key that stands for you, your sailor name, your looks, whether you have done the first voyage, and the day you agreed to the terms. If you sign in with Discord, it also keeps your Discord display name and a session key. Versions up to 2026.12.24.3 also kept your story, the last address you joined and, if you hosted, the progress of everybody who sailed on your seas. What they left there stays until you delete it.
+
+Your settings and the game's log files are in the game's own folder. The launcher keeps its settings and a log in its own folder under %LOCALAPPDATA%\\Programs. None of these files come to us unless you send them. Delete the folders and they are gone.
+
+## What you send when you play
+
+Our server receives:
+
+- your IP address, without which no connection is possible
+- the random key or sailor id that stands for you
+- your sailor name and your looks
+- what you do in the game while you are there
+- your voice, but only while you use voice chat, see below
+
+The other players see your sailor name, rank, title and looks, and what you do.
+
+While the title screen or the launcher is open, it asks our server about once a minute whether the sea is open. The server sees your IP address then, as with any web page, and does not write it down.
+
+## Voice chat
+
+Your microphone is open only while you hold the talk key, or between two presses of it if you choose that in the settings. While it is open, your voice goes to our server, which passes it on at once to the players who may hear it: your crew, and, unless you talk to your crew only, other players near you in the game. No other company is involved.
+
+We do not record, store, listen to or analyse what is said, and nothing is turned into text. The connection between your PC and our server is encrypted. Our server has to unlock the sound to pass it on, so it is not encrypted all the way from player to player. The players who hear you could record or stream you, and we cannot prevent that, so say nothing you would not say to strangers.
+
+You can switch voice chat off in the settings, limit it to your crew, or mute single players. Your choice of microphone and these settings stay on your PC. Whom you mute is kept in the server's memory and is gone when the sea closes. As long as we have not switched voice chat on, the talk key does nothing and your microphone stays shut.
+
+## What our server keeps
+
+- Your progress: sailor name, gold, reputation, how far you are in the story, counts of what you have done, looks, the crews you sailed with, and when you last played. It is filed under a scrambled form of your key or sailor id. The seas of the Stable and the Testing version each keep their own.
+- Log files, which can hold your IP address and when you joined and left.
+
+We use this to run the game, to keep your progress and to stop cheating and abuse. We keep progress until you have not played for 24 months, and log files for 30 days.
+
+So that nothing is lost if a machine breaks, copies of the progress are made every day, and OVHcloud makes a weekly copy of the whole machine. What we delete can stay in those copies for up to three weeks, and is then gone from them too.
+
+The server is one that we rent from OVHcloud in Virginia, in the United States. If you play from another country, your data goes there.
+
+## Signing in with Discord
+
+To play on our seas you sign in with Discord, in the game or in the launcher.
+
+Discord's own page opens in your browser and asks you first. We ask Discord only who you are, not for your email, your friends or your servers. Our sign-in service, which runs on the same rented server as the sea, then keeps:
+
+- your Discord display name, and your Discord account id in a scrambled form that cannot be read without our key
+- a random sailor id that we give you, and when you were last seen
+- a scrambled form of a session key for each PC you sign in on
+
+What lets us ask Discord about you is used once, handed back and never stored. A session key stops working 90 days after you last used it. The service holds your IP address and the address of the sea you join in memory for up to two minutes, to stop repeated tries and to let you in, and does not write them down. The sea gets your random sailor id, and nothing from Discord. Each time you join, it also gets your old random key, so that gold and rank from before can move over.
+
+What the service keeps is deleted when you choose "Delete my sign-in" in the game, or when you have not signed in or joined a sea for 24 months. Reports and bans are the exception, see below. Your progress on the sea is deleted when you write to us. Please write before you delete your sign-in, because afterwards we can no longer tell which progress was yours. Discord's own privacy policy covers what Discord does.
+
+## Reports and bans
+
+The server counts things that an honest copy of the game does not do. Once sign-in is switched on, a player, or the server itself, can report somebody. A report keeps:
+
+- who is reported: the Discord account id in its scrambled form, and the sailor name
+- why, and when
+- who reported it, by sailor id. The reported player never sees this, and it is removed if the one who reported deletes their sign-in
+- what the server noticed: those counts, minutes at sea, gold, reputation and stolen chests
+
+We delete a report once it is dealt with, and after 90 days at the latest. It stays that long even if the reported player deletes their sign-in. A person decides every ban, never a program. A ban keeps the scrambled Discord id, the display name, the reason and the dates until it ends, or for good if it has no end. If you think that a ban is wrong, write to tyler@kiptonic.com and we look at it again. Because voice chat is not recorded, a report about something said rests on what players tell us.
+
+## Downloads, updates and Ko-fi
+
+The launcher gets new versions from GitHub, which sees your IP address, as with any download. The Ko-fi link opens Ko-fi's own site in your browser. We learn there what Ko-fi tells us about a gift, and Ko-fi's privacy policy applies.
+
+## Who else gets it
+
+Nobody, apart from the companies named here that run servers or sign-in for us, and authorities if the law obliges us.
+
+## Why we may
+
+Where the law asks for a reason, as in the EU and the UK, it is this: we need the data to give you the game you asked for, and we have a legitimate interest in keeping it safe and fair for everybody, which is also why we keep reports and bans.
+
+## What you can ask for
+
+Wherever you live, you can ask us what we hold about you, and ask us to correct it, give you a copy or delete it, or object to how we use it. Write to tyler@kiptonic.com. We answer within 30 days, and may first check that the data is really yours. We never treat you worse for asking. If you live in the EU or the UK, you can also complain to your data protection authority.
+
+## Children
+
+Wakeward is not meant for children under 13, and we do not knowingly keep anything about them. If you think that a child under 13 has played, write to us and we delete it.
+
+## Keeping it safe
+
+We keep little, and only the people who run the game can reach it. No system is perfectly safe. If something goes wrong that puts you at risk, we tell you as the law requires.
+
+## Changes
+
+When this policy changes, the game shows you the new one before you play on.
