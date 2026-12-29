@@ -35,7 +35,7 @@ Attacking, robbing and sinking each other's ships is the game. These things are 
 
 Wakeward is played online, on a sea that runs on our server. The server can be down for repairs, for a new version or because of a fault, and then nobody can play.
 
-You can report a player who breaks these terms. We may remove anyone who breaks them, for a time or for good. A person decides that, and the game tells you the reason. If you think that we got it wrong, write to us at tyler@kiptonic.com and we look at it again.
+You can report a player who breaks these terms. We may remove anyone who breaks them, for a time or for good. A person decides that, and the game tells you the reason. If you think that we got it wrong, write to us at support@kiptonic.com and we look at it again.
 
 ## Your sign-in
 
@@ -73,4 +73,6 @@ Wakeward uses Unreal® Engine. Unreal® is a trademark or registered trademark o
 
 ## Reach us
 
-tyler@kiptonic.com
+For help with the game, faults, reports and bans: support@kiptonic.com
+
+For these terms, your data and anything legal: legal@kiptonic.com

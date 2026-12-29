@@ -2,7 +2,7 @@
 
 Wakeward, version of 2026-12-30
 
-This says what Wakeward knows about you, where that is kept and what you can do about it. Wakeward is made by Kiptonic, an independent developer in New York, USA ("we", "us"), who answers for the data described here. You can reach us at tyler@kiptonic.com.
+This says what Wakeward knows about you, where that is kept and what you can do about it. Wakeward is made by Kiptonic, an independent developer in New York, USA ("we", "us"), who answers for the data described here. You can reach us at legal@kiptonic.com, or at support@kiptonic.com for help with the game.
 
 ## In short
 
@@ -72,7 +72,7 @@ The server counts things that an honest copy of the game does not do. Once sign-
 - who reported it, by sailor id. The reported player never sees this, and it is removed if the one who reported deletes their sign-in
 - what the server noticed: those counts, minutes at sea, gold, reputation and stolen chests
 
-We delete a report once it is dealt with, and after 90 days at the latest. It stays that long even if the reported player deletes their sign-in. A person decides every ban, never a program. A ban keeps the scrambled Discord id, the display name, the reason and the dates until it ends, or for good if it has no end. If you think that a ban is wrong, write to tyler@kiptonic.com and we look at it again. Because voice chat is not recorded, a report about something said rests on what players tell us.
+We delete a report once it is dealt with, and after 90 days at the latest. It stays that long even if the reported player deletes their sign-in. A person decides every ban, never a program. A ban keeps the scrambled Discord id, the display name, the reason and the dates until it ends, or for good if it has no end. If you think that a ban is wrong, write to support@kiptonic.com and we look at it again. Because voice chat is not recorded, a report about something said rests on what players tell us.
 
 ## Downloads, updates and Ko-fi
 
@@ -88,7 +88,7 @@ Where the law asks for a reason, as in the EU and the UK, it is this: we need th
 
 ## What you can ask for
 
-Wherever you live, you can ask us what we hold about you, and ask us to correct it, give you a copy or delete it, or object to how we use it. Write to tyler@kiptonic.com. We answer within 30 days, and may first check that the data is really yours. We never treat you worse for asking. If you live in the EU or the UK, you can also complain to your data protection authority.
+Wherever you live, you can ask us what we hold about you, and ask us to correct it, give you a copy or delete it, or object to how we use it. Write to legal@kiptonic.com. We answer within 30 days, and may first check that the data is really yours. We never treat you worse for asking. If you live in the EU or the UK, you can also complain to your data protection authority.
 
 ## Children
 
