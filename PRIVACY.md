@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Wakeward, version of 2026-12-30
+Wakeward, version of 2026-12-31
 
 This says what Wakeward knows about you, where that is kept and what you can do about it. Wakeward is made by Kiptonic, an independent developer in New York, USA ("we", "us"), who answers for the data described here. You can reach us at legal@kiptonic.com, or at support@kiptonic.com for help with the game.
 
@@ -26,7 +26,7 @@ Our server receives:
 - what you do in the game while you are there
 - your voice, but only while you use voice chat, see below
 
-The other players see your sailor name, rank, title and looks, and what you do.
+The other players see your sailor name, rank, title and looks, the name and flag of your lasting crew if you are in one, and what you do.
 
 While the title screen or the launcher is open, it asks our server about once a minute whether the sea is open. The server sees your IP address then, as with any web page, and does not write it down.
 
@@ -41,7 +41,10 @@ You can switch voice chat off in the settings, limit it to your crew, or mute si
 ## What our server keeps
 
 - Your progress: sailor name, gold, reputation, how far you are in the story, counts of what you have done, looks, the crews you sailed with, and when you last played. It is filed under a scrambled form of your key or sailor id. The seas of the Stable and the Testing version each keep their own.
+- Lasting crews, if you are in one or invited to one: the crew's name and flag, who its members are, their roles and since when they belong to it, and open invitations. Once crews can own islands, also which islands are your crew's, what lies in their store and what is built there. Members and invited sailors are kept by sailor id or scrambled key, not by anything from Discord. If you are invited before you have any progress, we start an entry with your sailor name and when you were last here.
 - Log files, which can hold your IP address and when you joined and left.
+
+The members of a lasting crew see each other's sailor names and roles, roughly when each was last here, and who is invited. Whoever is invited sees the crew's name, its captain and how many it has. Every player can see whose an island is, what lies in its store and what is built there. An invitation ends after 7 days, and is taken out the next time something about the crew changes. You can leave a crew at any time. When your progress is deleted, you are taken out of your crew and its invitations too, and a crew without members is deleted, together with what it owned.
 
 We use this to run the game, to keep your progress and to stop cheating and abuse. We keep progress until you have not played for 24 months, and log files for 30 days.
 
@@ -63,6 +66,19 @@ What lets us ask Discord about you is used once, handed back and never stored. A
 
 What the service keeps is deleted when you choose "Delete my sign-in" in the game, or when you have not signed in or joined a sea for 24 months. Reports and bans are the exception, see below. Your progress on the sea is deleted when you write to us. Please write before you delete your sign-in, because afterwards we can no longer tell which progress was yours. Discord's own privacy policy covers what Discord does.
 
+## What Discord shows about your game
+
+If the Discord app runs on the same PC, the game tells it that you play Wakeward, so that your Discord profile can show it. This is separate from signing in. It goes from the game straight to the Discord app on your PC, not over our server, and we keep nothing of it. The game tells the app:
+
+- that you play Wakeward, and since when
+- roughly what you are doing: on the title screen, sailing, at anchor, in harbour, on an island or at sea
+- whether your ship is small or large, how many of your crew are playing and how many it holds
+- whether you serve in the Harbour Watch, and your rank when you sail alone
+
+It never tells which sea or island you are at, your crew's code, your sailor name, what loot you have, or that you are on another crew's ship. Who can see it on your profile is up to Discord and your settings there.
+
+This is on unless you switch it off: Settings, Interface, "Show on Discord". Streamer mode leaves only that you play and for how long.
+
 ## Reports and bans
 
 The server counts things that an honest copy of the game does not do. Once sign-in is switched on, a player, or the server itself, can report somebody. A report keeps:
@@ -80,7 +96,7 @@ The launcher gets new versions from GitHub, which sees your IP address, as with 
 
 ## Who else gets it
 
-Nobody, apart from the companies named here that run servers or sign-in for us, and authorities if the law obliges us.
+Nobody, apart from the companies named here that run servers or sign-in for us, Discord for what your profile shows, and authorities if the law obliges us.
 
 ## Why we may
 
