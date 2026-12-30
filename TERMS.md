@@ -1,6 +1,6 @@
 # Terms of Play
 
-Wakeward, version of 2026-12-30
+Wakeward, version of 2027-01-01
 
 These are the rules for playing Wakeward, a game by Kiptonic, an independent developer in New York, USA ("we", "us"). By choosing "Agree and play" you make an agreement with us on these terms. If you do not agree, please do not play.
 
@@ -26,7 +26,7 @@ Attacking, robbing and sinking each other's ships is the game. These things are 
 
 - threats, hate, harassment, sexual content, or sharing somebody's private details, in voice chat as anywhere else
 - recording other players' voices, or making those public, without their consent where the law asks for it
-- names that insult, or that pretend to be somebody else
+- names that insult, or that pretend to be somebody else. Your name in the game is your Discord display name, so this goes for that name too
 - cheats, bots, or using a fault in the game to spoil it for others
 - attacking or overloading anybody's PC, connection or server, or getting into a server without permission
 - anything against the law
@@ -35,7 +35,7 @@ Attacking, robbing and sinking each other's ships is the game. These things are 
 
 Wakeward is played online, on a sea that runs on our server. The server can be down for repairs, for a new version or because of a fault, and then nobody can play.
 
-You can report a player who breaks these terms. We may remove anyone who breaks them, for a time or for good. A person decides that, and the game tells you the reason. If you think that we got it wrong, write to us at support@kiptonic.com and we look at it again.
+If a player breaks these terms, you can report them in the game when they have just defeated you, or write to us at any time at support@kiptonic.com. We may remove anyone who breaks them, for a time or for good. A person decides that, and the game tells you the reason. If you think that we got it wrong, write to us at support@kiptonic.com and we look at it again.
 
 ## Your sign-in
 
